@@ -1,0 +1,17 @@
+
+let num= [ '1', '2', '3', '10' ];
+
+let [firstNumber, ...remainingnumber]=num;
+
+console.log("FirstNum: ",firstNumber);              //1
+console.log("Remainingnumber: ",remainingnumber);  //[ '2', '3', '10' ]
+
+console.log("------------------------------------------");
+
+let num1= [10, 20, 30, 40, 50, 60];
+
+let[mango, banana, ...remaningfruitcount]=num1;
+
+console.log("firstFruitcount :" ,mango);
+console.log("secondFruitcount :" ,banana);
+console.log("remaningfruitcount :" ,remaningfruitcount);
