@@ -24,3 +24,23 @@ else if(marks >=35 && marks <=44){
 else{
     console.log("fail");
 }
+
+console.log("-" .repeat(23));
+
+let amount = 3300;
+
+if(amount >=5000) {
+    console.log("20% Discount");
+}
+else if(amount >=4000){
+     console.log("20% Discount");
+}
+else if(amount >=3000){
+     console.log("15% Discount");
+}
+else if(amount >=1000){
+     console.log("10% Discount");
+}
+else{
+    console.log("No Discount");
+}
