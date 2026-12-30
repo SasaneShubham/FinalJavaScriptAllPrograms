@@ -38,4 +38,5 @@ console.log("Addition :", a+b);
     let mul= num1 * num2;
     return mul;
 }) (20,30);
+
 console.log(result);
